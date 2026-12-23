@@ -1,6 +1,10 @@
 /* Unified midnight-indigo personal portfolio stylesheet — simple, clean, and cohesive */
 :root {
-  --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #312e81 100%);
+  --bg-gradient:
+    radial-gradient(ellipse 68% 54% at 82% 18%, rgba(255, 255, 255, 0.56) 0%, rgba(219, 234, 254, 0.24) 44%, transparent 72%),
+    radial-gradient(ellipse 64% 52% at 18% 82%, rgba(255, 255, 255, 0.42) 0%, rgba(191, 219, 254, 0.2) 46%, transparent 74%),
+    radial-gradient(ellipse 50% 42% at 52% 48%, rgba(239, 246, 255, 0.28) 0%, transparent 70%),
+    linear-gradient(135deg, #0f172a 0%, #1e3a8a 46%, #2f55c4 74%, #6ea0f2 100%);
   --surface: rgba(255, 255, 255, 0.075);
   --surface-hover: rgba(255, 255, 255, 0.115);
   --surface-solid: #111c3d;
@@ -285,13 +289,14 @@ code {
   letter-spacing: -0.04em;
   line-height: 1.05;
   color: #ffffff;
+  text-shadow: 0 2px 20px rgba(15, 23, 42, 0.3);
 }
 
 .serif-accent {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 400;
-  color: var(--accent);
+  color: #dbeafe;
   font-size: 1.12em;
   letter-spacing: -0.01em;
   margin-left: 0.1em;
@@ -360,10 +365,11 @@ code {
   margin: 0 0 8px;
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: #dbeafe;
+  text-shadow: 0 1px 10px rgba(15, 23, 42, 0.35);
 }
 
 .section h2 {
@@ -373,13 +379,15 @@ code {
   letter-spacing: -0.03em;
   line-height: 1.1;
   color: #ffffff;
+  text-shadow: 0 2px 18px rgba(15, 23, 42, 0.28);
 }
 
 .section-sub {
   margin: 6px 0 0;
-  color: var(--text-muted);
+  color: rgba(248, 250, 252, 0.92);
   max-width: 58ch;
   font-size: 1rem;
+  text-shadow: 0 1px 12px rgba(15, 23, 42, 0.25);
 }
 
 /* About */
