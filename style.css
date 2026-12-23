@@ -1,13 +1,13 @@
 /* Clean, refined personal portfolio stylesheet — easy to read and customize */
 :root {
-  --bg: #fcfcfb;
-  --bg-alt: #f4f4f0;
+  --bg: #eef2f8;
+  --bg-alt: #e4eaf4;
   --surface: #ffffff;
   --text: #14181f;
-  --text-muted: #525b69;
-  --text-soft: #6b7280;
-  --border: rgba(20, 24, 31, 0.1);
-  --border-strong: rgba(20, 24, 31, 0.18);
+  --text-muted: #4b5563;
+  --text-soft: #64748b;
+  --border: rgba(20, 30, 56, 0.11);
+  --border-strong: rgba(20, 30, 56, 0.2);
   --accent: #2563eb;
   --accent-soft: #eff4ff;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -70,7 +70,7 @@ code {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(252, 252, 251, 0.82);
+  background: rgba(238, 242, 248, 0.86);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
@@ -239,6 +239,7 @@ code {
 .hero {
   position: relative;
   padding: 92px 0 84px;
+  background: linear-gradient(135deg, #e8efff 0%, #eef2f8 52%, #efeaf9 100%);
   border-bottom: 1px solid var(--border);
   overflow: hidden;
 }
@@ -250,7 +251,7 @@ code {
   width: 560px;
   height: 560px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(37, 99, 235, 0.11) 0%, rgba(252, 252, 251, 0) 70%);
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.18) 0%, rgba(238, 242, 248, 0) 70%);
   pointer-events: none;
 }
 
@@ -780,6 +781,7 @@ code {
   padding: 26px 0;
   font-size: 0.86rem;
   color: var(--text-soft);
+  background: var(--bg-alt);
 }
 
 .footer-inner {
