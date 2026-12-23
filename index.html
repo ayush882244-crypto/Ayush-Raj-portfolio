@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./style.css" />
@@ -20,7 +20,10 @@
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a href="#top" class="brand">Ayush Raj</a>
+        <a href="#top" class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Ayush Raj</span>
+        </a>
 
         <button
           type="button"
@@ -40,7 +43,7 @@
           <a href="#open-source">Open Source</a>
           <a href="#contact">Contact</a>
           <a href="./assets/Ayush_Raj_Resume.pdf" target="_blank" rel="noreferrer" class="nav-resume">
-            Resume
+            Resume ↗
           </a>
         </nav>
       </div>
@@ -49,17 +52,23 @@
     <main id="top">
       <!-- Hero -->
       <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
         <div class="container hero-grid">
           <div class="hero-text">
-            <p class="eyebrow">B.Tech CS (AI &amp; ML) · Bengaluru, India</p>
-            <h1>Hi, I&apos;m Ayush Raj.</h1>
+            <p class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>B.Tech CS (AI &amp; ML) · Bengaluru, India</span>
+            </p>
+            <h1>
+              Hi, I&apos;m <span class="serif-accent">Ayush Raj.</span>
+            </h1>
             <p class="lead">
               First-year Computer Science student specializing in Artificial Intelligence and
-              Machine Learning at Newton School of Technology. I enjoy building simple, useful
-              software, learning from first principles, and sharing my work openly on GitHub.
+              Machine Learning at Newton School of Technology. Building clean, useful software
+              from first principles and sharing every project openly on GitHub.
             </p>
             <div class="btn-row">
-              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#projects" class="btn btn-primary">Explore Projects ↓</a>
               <a href="./assets/Ayush_Raj_Resume.pdf" target="_blank" rel="noreferrer" class="btn btn-secondary">
                 Download Resume
               </a>
@@ -69,14 +78,17 @@
             </div>
           </div>
 
-          <div class="hero-photo-wrap">
-            <img
-              src="./assets/ayush-portrait.jpg"
-              alt="Portrait of Ayush Raj"
-              class="hero-photo"
-              width="280"
-              height="280"
-            />
+          <div class="hero-photo-stage">
+            <div class="hero-photo-ring" aria-hidden="true"></div>
+            <div class="hero-photo-wrap">
+              <img
+                src="./assets/ayush-portrait.jpg"
+                alt="Portrait of Ayush Raj"
+                class="hero-photo"
+                width="260"
+                height="260"
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -84,14 +96,23 @@
       <!-- About -->
       <section id="about" class="section">
         <div class="container">
-          <h2>About</h2>
-          <div class="about-grid">
-            <p>
-              I&apos;m early in my engineering journey and focused on building strong fundamentals in
-              programming, computer systems, web development, and AI/ML. Rather than listing skills I
-              haven&apos;t practiced yet, I keep every original project, coursework log, and
-              open-source fork clearly labeled on GitHub.
-            </p>
+          <div class="section-head reveal">
+            <p class="eyebrow">01 · About</p>
+            <h2>Building strong foundations <em>in public.</em></h2>
+          </div>
+
+          <div class="about-grid reveal">
+            <div class="about-copy">
+              <p>
+                I&apos;m early in my engineering journey and focused on building durable
+                fundamentals in programming, computer systems, web development, and AI/ML.
+              </p>
+              <p>
+                Rather than listing technologies I haven&apos;t practiced yet, I keep every
+                original project, coursework log, and community fork clearly labeled on GitHub.
+              </p>
+            </div>
+
             <div class="info-box">
               <div><span>Education</span><strong>B.Tech, Computer Science (1st Year)</strong></div>
               <div><span>University</span><strong>Newton School of Technology</strong></div>
@@ -106,115 +127,166 @@
       <!-- Projects -->
       <section id="projects" class="section section-alt">
         <div class="container">
-          <h2>Projects</h2>
-          <p class="section-sub">A clean look at what I&apos;ve built, submitted, and shipped so far.</p>
+          <div class="section-head reveal">
+            <p class="eyebrow">02 · Selected Work</p>
+            <h2>Projects &amp; <em>live demos.</em></h2>
+            <p class="section-sub">A clean look at what I&apos;ve built, submitted, and shipped so far.</p>
+          </div>
 
           <div class="project-grid">
-            <article class="card">
-              <div class="card-top">
-                <span class="tag">Live Web App</span>
+            <article class="card card-featured reveal">
+              <div class="card-body">
+                <div class="card-top">
+                  <span class="tag tag-live">Live Web App</span>
+                  <span class="card-num">01</span>
+                </div>
+                <h3>SAATHI (साथी)</h3>
+                <p>
+                  An AI-powered societal problem-solving platform designed to simplify reporting
+                  community concerns — from damaged roads and streetlights to sanitation and local
+                  civic infrastructure.
+                </p>
+                <div class="chip-row">
+                  <span>Firebase Hosting</span>
+                  <span>Next.js</span>
+                  <span>Civic Tech</span>
+                </div>
+                <div class="card-links">
+                  <a href="https://saathi-8b9bc.web.app/" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                    Visit Live Site ↗
+                  </a>
+                </div>
               </div>
-              <h3>SAATHI (साथी)</h3>
-              <p>
-                An AI-powered societal problem-solving platform that simplifies reporting community
-                concerns such as roads, streetlights, sanitation, and local infrastructure.
-              </p>
-              <p class="meta">Firebase Hosting · Next.js · Civic Tech</p>
-              <div class="card-links">
-                <a href="https://saathi-8b9bc.web.app/" target="_blank" rel="noreferrer">Live Site ↗</a>
+              <div class="featured-visual" aria-hidden="true">
+                <div class="visual-label">SAATHI // CIVIC PLATFORM</div>
+                <div class="visual-grid-lines">
+                  <span>Roads</span>
+                  <span>Streetlights</span>
+                  <span>Sanitation</span>
+                  <span>Infrastructure</span>
+                </div>
+                <div class="visual-url">saathi-8b9bc.web.app</div>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card reveal">
               <div class="card-top">
-                <span class="tag">ETHGlobal Mumbai</span>
+                <span class="tag tag-amber">ETHGlobal Mumbai</span>
+                <span class="card-num">02</span>
               </div>
               <h3>Newton&apos;s Lobby</h3>
               <p>
                 Official submission for ETHGlobal Mumbai (Nov 5–7, 2026): decentralized
                 infrastructure bridging physical locations and the digital economy.
               </p>
-              <p class="meta">Hackathon Submission · Certificate Verified</p>
+              <div class="chip-row">
+                <span>Hackathon Build</span>
+                <span>Certificate Verified</span>
+              </div>
               <div class="card-links">
-                <a href="https://ethglobal.com/showcase/newtons-lobby-d1rc8" target="_blank" rel="noreferrer">Showcase ↗</a>
+                <a href="https://ethglobal.com/showcase/newtons-lobby-d1rc8" target="_blank" rel="noreferrer">Showcase <span>↗</span></a>
                 <button type="button" class="link-btn" id="openCertBtn">View Certificate</button>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card reveal">
               <div class="card-top">
-                <span class="tag">Live Demo</span>
+                <span class="tag tag-indigo">Live Demo</span>
+                <span class="card-num">03</span>
               </div>
               <h3>LLM Pipeline Explorer</h3>
               <p>
                 Interactive single-file visualizer showing how LLMs turn text into tokens (Part 1)
                 and 3D semantic embeddings with Closest Pairs inspection using Plotly (Part 2).
               </p>
-              <p class="meta">HTML · CSS · JavaScript · Plotly 3D</p>
+              <div class="chip-row">
+                <span>HTML / CSS / JS</span>
+                <span>Plotly 3D</span>
+              </div>
               <div class="card-links">
-                <a href="./demos/llm-pipeline/" target="_blank" rel="noreferrer">Live Demo ↗</a>
-                <a href="https://github.com/ayush882244-crypto/llm-pipeline-explorer" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a href="./demos/llm-pipeline/" target="_blank" rel="noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/ayush882244-crypto/llm-pipeline-explorer" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card reveal">
               <div class="card-top">
-                <span class="tag">Live Demo</span>
+                <span class="tag tag-indigo">Live Demo</span>
+                <span class="card-num">04</span>
               </div>
               <h3>LLM Playground</h3>
               <p>
                 Dark-theme browser workbench for the Groq API with model switching, Prompt Analysis,
                 Speed &amp; Token Usage panels, session-only key storage, and curl/Python export.
               </p>
-              <p class="meta">HTML · CSS · JavaScript · Groq API</p>
+              <div class="chip-row">
+                <span>Groq API</span>
+                <span>JavaScript</span>
+                <span>Token Metrics</span>
+              </div>
               <div class="card-links">
-                <a href="./demos/llm-playground/" target="_blank" rel="noreferrer">Live Demo ↗</a>
-                <a href="https://github.com/ayush882244-crypto/llm-playground" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a href="./demos/llm-playground/" target="_blank" rel="noreferrer">Live Demo <span>↗</span></a>
+                <a href="https://github.com/ayush882244-crypto/llm-playground" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card reveal">
               <div class="card-top">
                 <span class="tag">Original Repo</span>
+                <span class="card-num">05</span>
               </div>
               <h3>Digital Detective</h3>
               <p>
                 Completed 9-mission CS foundations project covering IPOS, CLI pipes, OS processes,
                 compilers vs. interpreters, Git, networking, and custom Bash/Python converters.
               </p>
-              <p class="meta">Shell / Bash · Python · Git</p>
+              <div class="chip-row">
+                <span>Shell / Bash</span>
+                <span>Python</span>
+                <span>9 / 9 Complete</span>
+              </div>
               <div class="card-links">
-                <a href="https://github.com/ayush882244-crypto/digital-detective-8092" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a href="https://github.com/ayush882244-crypto/digital-detective-8092" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card reveal">
               <div class="card-top">
                 <span class="tag">Original Repo</span>
+                <span class="card-num">06</span>
               </div>
               <h3>Ayush-8092</h3>
               <p>
                 Modular Python toolkit combining Pillow image generation, QR code encoding,
                 composite posters, and Turtle graphics with a unified <code>run_all.py</code> runner.
               </p>
-              <p class="meta">Python · Pillow · qrcode · Turtle</p>
+              <div class="chip-row">
+                <span>Python</span>
+                <span>Pillow</span>
+                <span>qrcode</span>
+                <span>Turtle</span>
+              </div>
               <div class="card-links">
-                <a href="https://github.com/ayush882244-crypto/Ayush-8092" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a href="https://github.com/ayush882244-crypto/Ayush-8092" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
               </div>
             </article>
 
-            <article class="card">
+            <article class="card reveal">
               <div class="card-top">
                 <span class="tag">First Build</span>
+                <span class="card-num">07</span>
               </div>
               <h3>Number Guessing Game</h3>
               <p>
-                My first original public repository on GitHub — a simple Python command-line game
+                My first original public repository on GitHub — a clean Python command-line game
                 practicing user input, conditionals, and loops.
               </p>
-              <p class="meta">Python · CLI</p>
+              <div class="chip-row">
+                <span>Python</span>
+                <span>CLI</span>
+              </div>
               <div class="card-links">
-                <a href="https://github.com/ayush882244-crypto/number-guessing-game" target="_blank" rel="noreferrer">GitHub ↗</a>
+                <a href="https://github.com/ayush882244-crypto/number-guessing-game" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
               </div>
             </article>
           </div>
@@ -224,38 +296,47 @@
       <!-- Skills -->
       <section id="skills" class="section">
         <div class="container">
-          <h2>Skills</h2>
-          <p class="section-sub">Technologies I&apos;m currently building with, practicing, and exploring.</p>
+          <div class="section-head reveal">
+            <p class="eyebrow">03 · Capabilities</p>
+            <h2>Skills &amp; <em>interests.</em></h2>
+            <p class="section-sub">Technologies I&apos;m currently building with, practicing, and exploring.</p>
+          </div>
 
-          <div class="skills-grid">
+          <div class="skills-grid reveal">
             <div class="skill-group">
               <h3>Languages</h3>
-              <ul>
-                <li>Python (CLI tools, Pillow, qrcode, Turtle)</li>
-                <li>HTML &amp; CSS (semantic, responsive pages)</li>
-                <li>Shell / Bash (CLI commands, arithmetic scripts)</li>
-                <li>JavaScript (browser interactivity &amp; API tools)</li>
-              </ul>
+              <div class="skill-pills">
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Shell / Bash</span>
+                <span>JavaScript</span>
+              </div>
+              <p class="skill-note">CLI tools, Pillow/QR graphics, responsive web pages, and browser LLM utilities.</p>
             </div>
 
             <div class="skill-group">
               <h3>Tools &amp; Systems</h3>
-              <ul>
-                <li>Git &amp; GitHub (commits, branches, forks, PRs)</li>
-                <li>macOS / Unix Terminal &amp; Python venv</li>
-                <li>Binary, hexadecimal &amp; UTF-8 basics</li>
-                <li>OS processes, permissions &amp; DNS basics</li>
-              </ul>
+              <div class="skill-pills">
+                <span>Git &amp; GitHub</span>
+                <span>Unix Terminal</span>
+                <span>Python venv</span>
+                <span>Binary / Hex</span>
+                <span>DNS Basics</span>
+              </div>
+              <p class="skill-note">Commits, branches, pull requests, forks, OS processes, and UTF-8 fundamentals.</p>
             </div>
 
             <div class="skill-group">
               <h3>Areas of Interest</h3>
-              <ul>
-                <li>AI &amp; Machine Learning (B.Tech specialization)</li>
-                <li>LLM tooling (tokenization, embeddings, APIs)</li>
-                <li>Full-stack web products &amp; Firebase Hosting</li>
-                <li>Open-source collaboration</li>
-              </ul>
+              <div class="skill-pills">
+                <span>AI &amp; ML</span>
+                <span>LLM Tooling</span>
+                <span>Full-Stack Web</span>
+                <span>Firebase</span>
+                <span>Open Source</span>
+              </div>
+              <p class="skill-note">B.Tech AI/ML specialization, tokenization, embeddings, and helpful civic products.</p>
             </div>
           </div>
         </div>
@@ -264,36 +345,49 @@
       <!-- Open Source -->
       <section id="open-source" class="section section-alt">
         <div class="container">
-          <h2>Open Source &amp; Coursework PRs</h2>
-          <p class="section-sub">
-            Contributions submitted to <code>nst-org/exercism-go</code>, tracked in
-            <a href="https://github.com/ayush882244-crypto/S_and_AI_project_1" target="_blank" rel="noreferrer" class="inline-link">S_and_AI_project_1</a>.
-          </p>
+          <div class="section-head reveal">
+            <p class="eyebrow">04 · Open Source</p>
+            <h2>Contributions &amp; <em>PRs.</em></h2>
+            <p class="section-sub">
+              Pull requests submitted to <code>nst-org/exercism-go</code>, tracked in
+              <a href="https://github.com/ayush882244-crypto/S_and_AI_project_1" target="_blank" rel="noreferrer" class="inline-link">S_and_AI_project_1</a>.
+            </p>
+          </div>
 
-          <ul class="pr-list">
+          <ul class="pr-list reveal">
             <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/38" target="_blank" rel="noreferrer">PR #38</a>
-              <span>F1-0069 — Complete frequency counter explanation</span>
+              <a href="https://github.com/nst-org/exercism-go/pull/38" target="_blank" rel="noreferrer" class="pr-badge">PR #38</a>
+              <span class="pr-code">F1-0069</span>
+              <span class="pr-title">Complete frequency counter explanation</span>
+              <span class="pr-arrow" aria-hidden="true">↗</span>
             </li>
             <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/35" target="_blank" rel="noreferrer">PR #35</a>
-              <span>F2-0069 — Complete verification task</span>
+              <a href="https://github.com/nst-org/exercism-go/pull/35" target="_blank" rel="noreferrer" class="pr-badge">PR #35</a>
+              <span class="pr-code">F2-0069</span>
+              <span class="pr-title">Complete verification task</span>
+              <span class="pr-arrow" aria-hidden="true">↗</span>
             </li>
             <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/37" target="_blank" rel="noreferrer">PR #37</a>
-              <span>F3-0069 — Document zero input edge case</span>
+              <a href="https://github.com/nst-org/exercism-go/pull/37" target="_blank" rel="noreferrer" class="pr-badge">PR #37</a>
+              <span class="pr-code">F3-0069</span>
+              <span class="pr-title">Document zero input edge case</span>
+              <span class="pr-arrow" aria-hidden="true">↗</span>
             </li>
             <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/40" target="_blank" rel="noreferrer">PR #40</a>
-              <span>F4-0069 — Fix Go slice examples</span>
+              <a href="https://github.com/nst-org/exercism-go/pull/40" target="_blank" rel="noreferrer" class="pr-badge">PR #40</a>
+              <span class="pr-code">F4-0069</span>
+              <span class="pr-title">Fix Go slice examples</span>
+              <span class="pr-arrow" aria-hidden="true">↗</span>
             </li>
             <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/41" target="_blank" rel="noreferrer">PR #41</a>
-              <span>F5-0069 — Improve Diamond test case description</span>
+              <a href="https://github.com/nst-org/exercism-go/pull/41" target="_blank" rel="noreferrer" class="pr-badge">PR #41</a>
+              <span class="pr-code">F5-0069</span>
+              <span class="pr-title">Improve Diamond test case description</span>
+              <span class="pr-arrow" aria-hidden="true">↗</span>
             </li>
           </ul>
 
-          <p class="forks-note">
+          <p class="forks-note reveal">
             <strong>Community forks (for learning):</strong>
             <a href="https://github.com/ayush882244-crypto/exercism-go" target="_blank" rel="noreferrer">exercism-go</a>,
             <a href="https://github.com/ayush882244-crypto/vibe-engineering" target="_blank" rel="noreferrer">vibe-engineering</a>,
@@ -305,17 +399,22 @@
 
       <!-- Contact -->
       <section id="contact" class="section">
-        <div class="container contact-wrap">
-          <h2>Contact</h2>
-          <p class="section-sub">
-            Open to learning with other developers, collaborating on student projects, and good
-            conversations around AI and software engineering.
-          </p>
-          <div class="btn-row">
-            <a href="mailto:ayush882244@gmail.com" class="btn btn-primary">ayush882244@gmail.com</a>
-            <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy Email</button>
-            <a href="https://github.com/ayush882244-crypto" target="_blank" rel="noreferrer" class="btn btn-ghost">GitHub ↗</a>
-            <a href="https://www.linkedin.com/in/ayush-raj-b7b3522b4/" target="_blank" rel="noreferrer" class="btn btn-ghost">LinkedIn ↗</a>
+        <div class="container">
+          <div class="contact-card reveal">
+            <div>
+              <p class="eyebrow" style="color: #93c5fd;">05 · Contact</p>
+              <h2>Let&apos;s build <em>something useful.</em></h2>
+              <p class="contact-sub">
+                Open to learning with fellow developers, collaborating on student projects, and
+                thoughtful conversations around AI and software engineering.
+              </p>
+            </div>
+            <div class="btn-row">
+              <a href="mailto:ayush882244@gmail.com" class="btn btn-light">ayush882244@gmail.com</a>
+              <button type="button" class="btn btn-dark-outline" id="copyEmailBtn">Copy Email</button>
+              <a href="https://github.com/ayush882244-crypto" target="_blank" rel="noreferrer" class="btn btn-dark-outline">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/ayush-raj-b7b3522b4/" target="_blank" rel="noreferrer" class="btn btn-dark-outline">LinkedIn ↗</a>
+            </div>
           </div>
         </div>
       </section>
@@ -323,7 +422,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <span>© 2026 Ayush Raj</span>
+        <span>© 2026 Ayush Raj · Bengaluru, India</span>
         <a href="#top">Back to top ↑</a>
       </div>
     </footer>
@@ -333,7 +432,7 @@
       <div class="modal-box">
         <div class="modal-bar">
           <strong>ETHGlobal Mumbai — Certificate of Participation</strong>
-          <button type="button" class="btn btn-ghost" id="closeCertBtn">Close</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="closeCertBtn">Close</button>
         </div>
         <img
           src="./assets/ethglobal-mumbai-2026.jpg"

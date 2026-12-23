@@ -60,3 +60,32 @@ if (certModal) {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') closeCert();
 });
+
+// Subtle scroll-in reveal (never hides content if scrolled past or reduced motion)
+const reveals = document.querySelectorAll('.reveal');
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08 }
+  );
+  reveals.forEach((el) => observer.observe(el));
+
+  const revealPassed = () => {
+    reveals.forEach((el) => {
+      if (el.getBoundingClientRect().top <= window.innerHeight * 1.05) {
+        el.classList.add('is-visible');
+      }
+    });
+  };
+  window.addEventListener('scroll', revealPassed, { passive: true });
+  revealPassed();
+} else {
+  reveals.forEach((el) => el.classList.add('is-visible'));
+}
