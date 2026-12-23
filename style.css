@@ -507,8 +507,9 @@ code {
 
 .featured-visual {
   border-radius: 10px;
-  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-  color: #fff;
+  background: #ffffff;
+  color: var(--text);
+  border: 1px solid var(--border);
   padding: 22px;
   display: flex;
   flex-direction: column;
@@ -519,8 +520,9 @@ code {
 .visual-label {
   font-family: var(--font-mono);
   font-size: 0.72rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
-  color: #93c5fd;
+  color: var(--accent);
 }
 
 .visual-grid-lines {
@@ -532,16 +534,17 @@ code {
 .visual-grid-lines span {
   font-size: 0.82rem;
   font-weight: 600;
+  color: var(--text);
   padding: 10px 12px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
 }
 
 .visual-url {
   font-family: var(--font-mono);
   font-size: 0.74rem;
-  color: rgba(226, 232, 240, 0.88);
+  color: var(--text-soft);
 }
 
 .card-top {
