@@ -1,15 +1,16 @@
 /* Clean, refined personal portfolio stylesheet — easy to read and customize */
 :root {
-  --bg: #eef2f8;
-  --bg-alt: #e4eaf4;
+  --bg: #dce6f5;
+  --bg-alt: #e6e1f4;
   --surface: #ffffff;
-  --text: #14181f;
-  --text-muted: #4b5563;
-  --text-soft: #64748b;
-  --border: rgba(20, 30, 56, 0.11);
-  --border-strong: rgba(20, 30, 56, 0.2);
+  --navy: #0f172a;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --text-soft: #5b6678;
+  --border: rgba(15, 23, 42, 0.12);
+  --border-strong: rgba(15, 23, 42, 0.22);
   --accent: #2563eb;
-  --accent-soft: #eff4ff;
+  --accent-soft: #e0ebff;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   --font-serif: 'Instrument Serif', Georgia, serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -70,10 +71,10 @@ code {
   position: sticky;
   top: 0;
   z-index: 30;
-  background: rgba(238, 242, 248, 0.86);
+  background: rgba(15, 23, 42, 0.9);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .header-inner {
@@ -91,14 +92,15 @@ code {
   font-size: 1rem;
   font-weight: 700;
   letter-spacing: -0.02em;
+  color: #ffffff;
 }
 
 .brand-dot {
   width: 9px;
   height: 9px;
   border-radius: 999px;
-  background: var(--accent);
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  background: #60a5fa;
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
 }
 
 .nav-links {
@@ -107,7 +109,7 @@ code {
   gap: 24px;
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--text-muted);
+  color: rgba(241, 245, 249, 0.8);
 }
 
 .nav-links a {
@@ -115,20 +117,21 @@ code {
 }
 
 .nav-links a:hover {
-  color: var(--text);
+  color: #ffffff;
 }
 
 .nav-resume {
-  color: var(--accent) !important;
+  color: #0f172a !important;
   font-weight: 600;
-  background: var(--accent-soft);
-  padding: 6px 12px;
+  background: #dbeafe;
+  padding: 6px 13px;
   border-radius: 999px;
   transition: background-color 0.18s, transform 0.18s !important;
 }
 
 .nav-resume:hover {
-  background: #dbeafe;
+  background: #ffffff;
+  color: #1d4ed8 !important;
   transform: translateY(-1px);
 }
 
@@ -137,9 +140,9 @@ code {
   font: inherit;
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--text);
-  background: var(--surface);
-  border: 1px solid var(--border-strong);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: var(--radius-sm);
   padding: 6px 13px;
   cursor: pointer;
@@ -235,23 +238,24 @@ code {
   border-color: rgba(255, 255, 255, 0.45);
 }
 
-/* Hero */
+/* Hero — Rich Midnight Indigo Gradient */
 .hero {
   position: relative;
-  padding: 92px 0 84px;
-  background: linear-gradient(135deg, #e8efff 0%, #eef2f8 52%, #efeaf9 100%);
-  border-bottom: 1px solid var(--border);
+  padding: 96px 0 88px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 58%, #312e81 100%);
+  color: #f8fafc;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   overflow: hidden;
 }
 
 .hero-glow {
   position: absolute;
   top: -120px;
-  right: -80px;
+  right: -60px;
   width: 560px;
   height: 560px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(37, 99, 235, 0.18) 0%, rgba(238, 242, 248, 0) 70%);
+  background: radial-gradient(circle, rgba(96, 165, 250, 0.34) 0%, rgba(167, 139, 250, 0.14) 40%, rgba(15, 23, 42, 0) 72%);
   pointer-events: none;
 }
 
@@ -269,22 +273,22 @@ code {
   align-items: center;
   gap: 8px;
   margin: 0 0 20px;
-  padding: 6px 13px;
+  padding: 6px 14px;
   border-radius: 999px;
-  border: 1px solid var(--border);
-  background: var(--surface);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
   font-size: 0.82rem;
   font-weight: 500;
-  color: var(--text-muted);
-  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  color: #e2e8f0;
 }
 
 .status-dot {
   width: 7px;
   height: 7px;
   border-radius: 999px;
-  background: #16a34a;
-  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.16);
+  background: #4ade80;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.22);
 }
 
 .hero h1 {
@@ -292,16 +296,18 @@ code {
   font-size: clamp(2.65rem, 5.8vw, 4.15rem);
   font-weight: 800;
   letter-spacing: -0.04em;
-  line-height: 1.04;
+  line-height: 1.05;
+  color: #ffffff;
 }
 
 .serif-accent {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 400;
-  color: var(--accent);
+  color: #93c5fd;
   font-size: 1.12em;
   letter-spacing: -0.01em;
+  margin-left: 0.1em;
 }
 
 .lead {
@@ -309,7 +315,40 @@ code {
   max-width: 54ch;
   font-size: 1.08rem;
   line-height: 1.66;
-  color: var(--text-muted);
+  color: rgba(226, 232, 240, 0.9);
+}
+
+.hero .btn-primary {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
+}
+
+.hero .btn-primary:hover {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.hero .btn-secondary {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.hero .btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.55);
+}
+
+.hero .btn-ghost {
+  color: #e2e8f0;
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.hero .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
 }
 
 .hero-photo-stage {
@@ -323,9 +362,9 @@ code {
 
 .hero-photo-ring {
   position: absolute;
-  inset: -10px;
+  inset: -11px;
   border-radius: 50%;
-  border: 1px dashed rgba(37, 99, 235, 0.28);
+  border: 1.5px dashed rgba(147, 197, 253, 0.45);
 }
 
 .hero-photo-wrap {
@@ -333,9 +372,9 @@ code {
   height: 256px;
   border-radius: 50%;
   overflow: hidden;
-  border: 5px solid #fff;
+  border: 5px solid rgba(255, 255, 255, 0.92);
   background: #f1f5f9;
-  box-shadow: 0 18px 40px rgba(20, 24, 31, 0.12), 0 0 0 1px var(--border);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.38);
   transition: transform 0.35s var(--ease);
 }
 
@@ -780,8 +819,8 @@ code {
 .site-footer {
   padding: 26px 0;
   font-size: 0.86rem;
-  color: var(--text-soft);
-  background: var(--bg-alt);
+  color: rgba(226, 232, 240, 0.8);
+  background: #0f172a;
 }
 
 .footer-inner {
@@ -792,7 +831,7 @@ code {
 }
 
 .footer-inner a:hover {
-  color: var(--text);
+  color: #ffffff;
 }
 
 /* Certificate Modal */
@@ -860,13 +899,13 @@ code {
     top: 66px;
     left: 0;
     right: 0;
-    background: #fff;
-    border-bottom: 1px solid var(--border);
+    background: #0f172a;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     padding: 18px 24px;
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
-    box-shadow: 0 12px 28px rgba(20, 24, 31, 0.08);
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.3);
   }
 
   .nav-links.is-open {
