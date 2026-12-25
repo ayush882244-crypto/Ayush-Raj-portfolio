@@ -35,6 +35,7 @@ if (copyEmailBtn) {
 // Certificate modal
 const certModal = document.getElementById('certModal');
 const openCertBtn = document.getElementById('openCertBtn');
+const openCertThumbBtn = document.getElementById('openCertThumbBtn');
 const closeCertBtn = document.getElementById('closeCertBtn');
 
 const closeCert = () => {
@@ -43,6 +44,12 @@ const closeCert = () => {
 
 if (openCertBtn && certModal) {
   openCertBtn.addEventListener('click', () => {
+    certModal.hidden = false;
+  });
+}
+
+if (openCertThumbBtn && certModal) {
+  openCertThumbBtn.addEventListener('click', () => {
     certModal.hidden = false;
   });
 }

@@ -14,7 +14,7 @@
       href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./style.css?v=20261223f" />
+    <link rel="stylesheet" href="./style.css?v=20261225a" />
     <script src="./script.js" defer></script>
   </head>
   <body>
@@ -40,7 +40,6 @@
           <a href="#about">About</a>
           <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
-          <a href="#open-source">Open Source</a>
           <a href="#contact">Contact</a>
           <a href="./assets/Ayush_Raj_Resume.pdf" target="_blank" rel="noreferrer" class="nav-resume">
             Resume ↗
@@ -134,11 +133,50 @@
           </div>
 
           <div class="project-grid">
+            <article class="card card-featured card-eth-highlight reveal">
+              <div class="card-body">
+                <div class="card-top">
+                  <span class="tag tag-eth">★ Featured · ETHGlobal Mumbai</span>
+                  <span class="card-num">01</span>
+                </div>
+                <h3>Newton&apos;s Lobby</h3>
+                <p>
+                  Official submission for <strong>ETHGlobal Mumbai (Nov 5–7, 2026)</strong>:
+                  decentralized infrastructure bridging physical locations and the digital economy.
+                  Verified by an official Certificate of Participation signed by Kartik Talwar,
+                  Co-founder, ETHGlobal.
+                </p>
+                <div class="chip-row">
+                  <span>ETHGlobal Mumbai</span>
+                  <span>Nov 5–7, 2026</span>
+                  <span>Certificate Verified</span>
+                </div>
+                <div class="card-links">
+                  <a href="https://ethglobal.com/showcase/newtons-lobby-d1rc8" target="_blank" rel="noreferrer" class="btn btn-primary btn-sm">
+                    ETHGlobal Showcase ↗
+                  </a>
+                  <button type="button" class="link-btn" id="openCertBtn">View Full Certificate</button>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="eth-cert-preview"
+                id="openCertThumbBtn"
+                aria-label="Enlarge ETHGlobal Mumbai Certificate of Participation"
+              >
+                <img
+                  src="./assets/ethglobal-mumbai-2026.jpg"
+                  alt="ETHGlobal Mumbai Certificate of Participation awarded to Ayush Raj for submitting Newton's Lobby"
+                />
+                <span>Click to enlarge certificate ↗</span>
+              </button>
+            </article>
+
             <article class="card card-featured reveal">
               <div class="card-body">
                 <div class="card-top">
                   <span class="tag tag-live">Live Web App</span>
-                  <span class="card-num">01</span>
+                  <span class="card-num">02</span>
                 </div>
                 <h3>SAATHI</h3>
                 <p>
@@ -166,26 +204,6 @@
                   <span>Infrastructure</span>
                 </div>
                 <div class="visual-url">saathi-8b9bc.web.app</div>
-              </div>
-            </article>
-
-            <article class="card reveal">
-              <div class="card-top">
-                <span class="tag tag-amber">ETHGlobal Mumbai</span>
-                <span class="card-num">02</span>
-              </div>
-              <h3>Newton&apos;s Lobby</h3>
-              <p>
-                Official submission for ETHGlobal Mumbai (Nov 5–7, 2026): decentralized
-                infrastructure bridging physical locations and the digital economy.
-              </p>
-              <div class="chip-row">
-                <span>Hackathon Build</span>
-                <span>Certificate Verified</span>
-              </div>
-              <div class="card-links">
-                <a href="https://ethglobal.com/showcase/newtons-lobby-d1rc8" target="_blank" rel="noreferrer">Showcase <span>↗</span></a>
-                <button type="button" class="link-btn" id="openCertBtn">View Certificate</button>
               </div>
             </article>
 
@@ -227,66 +245,6 @@
               <div class="card-links">
                 <a href="./demos/llm-playground/" target="_blank" rel="noreferrer">Live Demo <span>↗</span></a>
                 <a href="https://github.com/ayush882244-crypto/llm-playground" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-              </div>
-            </article>
-
-            <article class="card reveal">
-              <div class="card-top">
-                <span class="tag">Original Repo</span>
-                <span class="card-num">05</span>
-              </div>
-              <h3>Digital Detective</h3>
-              <p>
-                Completed 9-mission CS foundations project covering IPOS, CLI pipes, OS processes,
-                compilers vs. interpreters, Git, networking, and custom Bash/Python converters.
-              </p>
-              <div class="chip-row">
-                <span>Shell / Bash</span>
-                <span>Python</span>
-                <span>9 / 9 Complete</span>
-              </div>
-              <div class="card-links">
-                <a href="https://github.com/ayush882244-crypto/digital-detective-8092" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-              </div>
-            </article>
-
-            <article class="card reveal">
-              <div class="card-top">
-                <span class="tag">Original Repo</span>
-                <span class="card-num">06</span>
-              </div>
-              <h3>Ayush-8092</h3>
-              <p>
-                Modular Python toolkit combining Pillow image generation, QR code encoding,
-                composite posters, and Turtle graphics with a unified <code>run_all.py</code> runner.
-              </p>
-              <div class="chip-row">
-                <span>Python</span>
-                <span>Pillow</span>
-                <span>qrcode</span>
-                <span>Turtle</span>
-              </div>
-              <div class="card-links">
-                <a href="https://github.com/ayush882244-crypto/Ayush-8092" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-              </div>
-            </article>
-
-            <article class="card reveal">
-              <div class="card-top">
-                <span class="tag">First Build</span>
-                <span class="card-num">07</span>
-              </div>
-              <h3>Number Guessing Game</h3>
-              <p>
-                My first original public repository on GitHub — a clean Python command-line game
-                practicing user input, conditionals, and loops.
-              </p>
-              <div class="chip-row">
-                <span>Python</span>
-                <span>CLI</span>
-              </div>
-              <div class="card-links">
-                <a href="https://github.com/ayush882244-crypto/number-guessing-game" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
               </div>
             </article>
           </div>
@@ -333,67 +291,12 @@
         </div>
       </section>
 
-      <!-- Open Source -->
-      <section id="open-source" class="section section-alt">
-        <div class="container">
-          <div class="section-head reveal">
-            <p class="eyebrow">04 · Open Source</p>
-            <h2>Contributions &amp; <em>PRs.</em></h2>
-            <p class="section-sub">
-              Pull requests submitted to <code>nst-org/exercism-go</code>, tracked in
-              <a href="https://github.com/ayush882244-crypto/S_and_AI_project_1" target="_blank" rel="noreferrer" class="inline-link">S_and_AI_project_1</a>.
-            </p>
-          </div>
-
-          <ul class="pr-list reveal">
-            <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/38" target="_blank" rel="noreferrer" class="pr-badge">PR #38</a>
-              <span class="pr-code">F1-0069</span>
-              <span class="pr-title">Complete frequency counter explanation</span>
-              <span class="pr-arrow" aria-hidden="true">↗</span>
-            </li>
-            <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/35" target="_blank" rel="noreferrer" class="pr-badge">PR #35</a>
-              <span class="pr-code">F2-0069</span>
-              <span class="pr-title">Complete verification task</span>
-              <span class="pr-arrow" aria-hidden="true">↗</span>
-            </li>
-            <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/37" target="_blank" rel="noreferrer" class="pr-badge">PR #37</a>
-              <span class="pr-code">F3-0069</span>
-              <span class="pr-title">Document zero input edge case</span>
-              <span class="pr-arrow" aria-hidden="true">↗</span>
-            </li>
-            <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/40" target="_blank" rel="noreferrer" class="pr-badge">PR #40</a>
-              <span class="pr-code">F4-0069</span>
-              <span class="pr-title">Fix Go slice examples</span>
-              <span class="pr-arrow" aria-hidden="true">↗</span>
-            </li>
-            <li>
-              <a href="https://github.com/nst-org/exercism-go/pull/41" target="_blank" rel="noreferrer" class="pr-badge">PR #41</a>
-              <span class="pr-code">F5-0069</span>
-              <span class="pr-title">Improve Diamond test case description</span>
-              <span class="pr-arrow" aria-hidden="true">↗</span>
-            </li>
-          </ul>
-
-          <p class="forks-note reveal">
-            <strong>Community forks (for learning):</strong>
-            <a href="https://github.com/ayush882244-crypto/exercism-go" target="_blank" rel="noreferrer">exercism-go</a>,
-            <a href="https://github.com/ayush882244-crypto/vibe-engineering" target="_blank" rel="noreferrer">vibe-engineering</a>,
-            <a href="https://github.com/ayush882244-crypto/workbook" target="_blank" rel="noreferrer">workbook</a>,
-            <a href="https://github.com/ayush882244-crypto/dev-sena" target="_blank" rel="noreferrer">dev-sena</a>.
-          </p>
-        </div>
-      </section>
-
       <!-- Contact -->
       <section id="contact" class="section">
         <div class="container">
           <div class="contact-card reveal">
             <div>
-              <p class="eyebrow">05 · Contact</p>
+              <p class="eyebrow">04 · Contact</p>
               <h2>Let&apos;s build <em>something useful.</em></h2>
               <p class="contact-sub">
                 Open to learning with fellow developers, collaborating on student projects, and
